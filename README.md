@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.** It is an unmodified fork of [phin1x/go-ipp](https://github.com/phin1x/go-ipp) with no Stord changes. Use the upstream project instead.
+
 # go-ipp
 
 [![Version](https://img.shields.io/github/release-pre/phin1x/go-ipp.svg)](https://github.com/phin1x/go-ipp/releases/tag/v1.6.1)
